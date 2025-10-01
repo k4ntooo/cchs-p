@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unit Bisnis - CCHS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="css/styles.min.css" rel="stylesheet"></head>
+<body>
+    <div class="main">
+        <aside class="sidebar">
+    <div class="sidebar-header">
+        <img src="img/logo-jatelindo.png" alt="logo jatelindo" />
+    </div>
+    <div class="sidebar-account">
+        <div class="account-avatar">SP</div>
+        <div class="account-info">
+            <h3 class="account-name">Samanta Putri</h3>
+            <h6 class="account-role">Super Admin</h6>
+        </div>
+    </div>
+    <ul class="sidebar-notification">
+        <li class="sidebar-menu-item">
+            <a href="notification.html">
+                Notification
+                <span class="badge text-bg-danger">1</span>
+            </a>
+        </li>
+    </ul>
+    <ul class="sidebar-menu">
+        <li class="sidebar-menu-item">
+            <a href="dashboard.html">Dashboard</a>
+        </li>
+        <li class="sidebar-menu-item">
+            <a href="transaction-report.html">Transaction Report</a>
+        </li>
+        <li class="sidebar-menu-item">
+            <a href="#">Revenue Report</a>
+        </li>
+        <li class="sidebar-menu-item">
+            <a href="#">Apportionment Summary</a>
+        </li>
+        <li class="sidebar-menu-item">
+            <a href="#">Disbursement Report</a>
+        </li>
+        <li class="sidebar-menu-divider">
+            <span class="line"></span>
+        </li>
+        <li class="sidebar-menu-item">
+            <a href="mitra.html">Mitra</a>
+        </li>
+        <li class="sidebar-menu-item">
+            <a href="unit-bisnis.html">Unit Bisnis</a>
+        </li>
+        <li class="sidebar-menu-item">
+            <a href="merchant.html">Merchant</a>
+        </li>
+        <li class="sidebar-menu-item">
+            <a href="consortium.html">Consortium</a>
+        </li>
+        <li class="sidebar-menu-item">
+            <a href="user.html">User</a>
+        </li>
+        <li class="sidebar-menu-divider">
+            <span class="line"></span>
+        </li>
+    </ul>
+    <div class="sidebar-settings">
+        <a href="#" class="settings-menu action--logout">
+            <img src="img/ic-logout.svg" alt="ic-logout">
+            <span>Logout</span>
+        </a>
+    </div>
+</aside>
+        <div class="content">
+            <div class="content-header">
+                <div class="title-header">
+                    <h1>Unit Bisnis</h1>
+                </div>
+                <div class="title-action">
+                    <button type="button" class="btn btn-add" data-bs-toggle="modal" data-bs-target="#modalAdd">+&nbsp;&nbsp;Add Unit Business</button>
+                </div>
+            </div>
+            <div class="content-table">
+                <table id="tableUnitBisnis" class="table table-colored table-hover nowrap" cellspacing="0" width="100%">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Mitra</th>
+                            <th>PTO</th>
+                            <th>Tax</th>
+                            <th>Bank</th>
+                            <th>Rekening</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="text-center">1</td>
+                            <td>JakLingko</td>
+                            <td>MRT</td>
+                            <td>10%</td>
+                            <td>Mandiri</td>
+                            <td>1560009812345</td>
+                            <td>
+                                <div class="dt-actions d-flex align-items-center">
+                                    <button class="btn btn-dt-action action-warning" data-bs-toggle="modal" data-bs-target="#modalAdd">
+                                        <span class="dt-icon-edit"></span>
+                                        Edit
+                                    </button>
+                                    <button class="btn btn-dt-action action-danger" data-bs-toggle="modal" data-bs-target="#modalDelete">
+                                        <span class="dt-icon-delete"></span>
+                                        Delete
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="text-center">2</td>
+                            <td>JakLingko</td>
+                            <td>TJ</td>
+                            <td>9%</td>
+                            <td>Mandiri</td>
+                            <td>1560009812345</td>
+                            <td>
+                                <div class="dt-actions d-flex align-items-center">
+                                    <button class="btn btn-dt-action action-warning" data-bs-toggle="modal" data-bs-target="#modalAdd">
+                                        <span class="dt-icon-edit"></span>
+                                        Edit
+                                    </button>
+                                    <button class="btn btn-dt-action action-danger" data-bs-toggle="modal" data-bs-target="#modalDelete">
+                                        <span class="dt-icon-delete"></span>
+                                        Delete
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="text-center">3</td>
+                            <td>JakLingko</td>
+                            <td>KCI</td>
+                            <td>7%</td>
+                            <td>Mandiri</td>
+                            <td>1560009812345</td>
+                            <td>
+                                <div class="dt-actions d-flex align-items-center">
+                                    <button class="btn btn-dt-action action-warning" data-bs-toggle="modal" data-bs-target="#modalAdd">
+                                        <span class="dt-icon-edit"></span>
+                                        Edit
+                                    </button>
+                                    <button class="btn btn-dt-action action-danger" data-bs-toggle="modal" data-bs-target="#modalDelete">
+                                        <span class="dt-icon-delete"></span>
+                                        Delete
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                        <tr>
+                            <td class="text-center">4</td>
+                            <td>JakLingko</td>
+                            <td>LRT</td>
+                            <td>8%</td>
+                            <td>Mandiri</td>
+                            <td>1560009812345</td>
+                            <td>
+                                <div class="dt-actions d-flex align-items-center">
+                                    <button class="btn btn-dt-action action-warning" data-bs-toggle="modal" data-bs-target="#modalAdd">
+                                        <span class="dt-icon-edit"></span>
+                                        Edit
+                                    </button>
+                                    <button class="btn btn-dt-action action-danger" data-bs-toggle="modal" data-bs-target="#modalDelete">
+                                        <span class="dt-icon-delete"></span>
+                                        Delete
+                                    </button>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade modal-custom" id="modalAdd" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalLabel">Add Unit Business</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <form action="#" autocomplete="off">
+                    <div class="modal-body">
+                        <div class="form-group-custom">
+                            <div class="form-group-item">
+                                <label for="mitra" class="form-label">Mitra</label>
+                                <select name="mitra" id="mitra" class="form-select select2" data-placeholder="Select mitra" required>
+                                    <option></option>
+                                    <option value="1">JakLingko 1</option>
+                                    <option value="2">JakLingko 2</option>
+                                    <option value="3">JakLingko 3</option>
+                                </select>
+                                <div class="invalid-feedback">
+                                    Please provide mitra.
+                                </div>
+                            </div>
+                            <div class="form-group-item">
+                                <label for="pto" class="form-label">PTO</label>
+                                <input type="text" class="form-control" id="pto" placeholder="Input PTO name" required />
+                                <div class="invalid-feedback">
+                                    Please provide PTO name.
+                                </div>
+                            </div>
+                            <div class="form-group-item">
+                                <label for="tax" class="form-label">Tax</label>
+                                <div class="input-group">
+                                    <input type="text" class="form-control" id="tax" placeholder="Input nominal" aria-describedby="tax-addon">
+                                    <span class="input-group-text" id="tax-addon"><span>%</span>&nbsp;(Percent)</span>
+                                </div>
+                                <div class="invalid-feedback">
+                                    Please provide Tax.
+                                </div>
+                            </div>
+                            <div class="form-group-item">
+                                <label for="bank" class="form-label">Bank</label>
+                                <select name="bank" id="bank" class="form-select select2" data-placeholder="Select Bank" required>
+                                    <option></option>
+                                    <option value="1">Mandiri</option>
+                                    <option value="2">BCA</option>
+                                </select>
+                                <div class="invalid-feedback">
+                                    Please provide bank.
+                                </div>
+                            </div>
+                            <div class="form-group-item">
+                                <label for="rekening" class="form-label">Rekening</label>
+                                <div class="input-group">
+                                    <span class="input-group-text mw-50" id="rekening-addon"><span>-</span></span>
+                                    <input type="text" class="form-control" id="rekening" placeholder="Input rekening number" aria-describedby="rekening-addon">
+                                </div>
+                                <div class="invalid-feedback">
+                                    Please provide Rekening.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="submit" class="btn btn-add">Save</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade modal-custom" id="modalDelete" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="block-warning-delete d-flex flex-column">
+                        <img src="img/ic-delete-warning.svg" class="icon-delete-warning" alt="icon delete warning" />
+                        <div class="d-flex flex-column align-items-center">
+                            <h3>Delete Unit Business</h3>
+                            <p>Are you sure you want to remove it from the list?</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer d-flex align-items-center justify-content-between">
+                    <button type="button" class="btn btn-default" data-bs-dismiss="modal">Cancel</button>
+                    <button type="submit" class="btn btn-add" data-bs-toggle="modal" data-bs-target="#modalSuccess">Ok, Delete</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade modal-custom" id="modalSuccess" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-body">
+                    <div class="block-warning-delete d-flex flex-column">
+                        <img src="img/ic-success-alert.svg" class="icon-delete-warning" alt="icon success alert" />
+                        <div class="d-flex flex-column align-items-center">
+                            <h3>Success</h3>
+                            <p>Successfully removed from the list</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+<script src="js/app.min.js"></script><script src="js/unit-bisnis.min.js"></script></body>
+</html>
